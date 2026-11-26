@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "prestart": "node ./prestart.js",
-    "start": "nodemon -e js,html,json --ignore './apidocs/*' --ignore './public/*' --ignore './node_modules/*'  ./bin/www",
+    "start": "node init && nodemon -e js,html,json --ignore './apidocs/*' --ignore './public/*' --ignore './node_modules/*'  ./bin/www",
     "test": "npm run test-unit",
     "test-unit": "NODE_ENV=test mocha -t 15000 --reporter list './{,!(node_modules)/**}/*.spec.js'"
   },
@@ -20,7 +20,7 @@
     "chai-as-promised": "^7.1.1",
     "cookie-parser": "^1.4.4",
     "debug": "~2.6.9",
-    "express": "^4.16.4",
+    "express": "^4.22.3",
     "express-breadcrumbs": "0.0.2",
     "express-device": "^0.4.2",
     "express-validator": "^5.3.1",
